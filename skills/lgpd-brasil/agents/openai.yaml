@@ -1,0 +1,4 @@
+interface:
+  display_name: "LGPD Brasil"
+  short_description: "Auditoria e implementação de LGPD em software e IA"
+  default_prompt: "Faça uma auditoria LGPD deste projeto usando a skill lgpd-brasil."

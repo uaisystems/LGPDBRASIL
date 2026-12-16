@@ -1,0 +1,21 @@
+{
+  "name": "lgpdbrasil",
+  "owner": {
+    "name": "uaisystems",
+    "url": "https://github.com/uaisystems"
+  },
+  "metadata": {
+    "description": "Skills de conformidade com a LGPD para agentes de código.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "lgpd-brasil",
+      "source": "./",
+      "description": "Auditoria, verificação e implementação de LGPD para SaaS, sites, apps e sistemas com IA.",
+      "version": "1.0.0",
+      "category": "security",
+      "keywords": ["lgpd", "privacidade", "anpd", "compliance", "ia"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "lgpd-brasil",
+  "version": "1.0.0",
+  "description": "Auditoria, verificação e implementação de conformidade com a LGPD (Lei 13.709/2018, atualizada até a Lei 15.352/2026) para SaaS, sites, apps e sistemas com IA.",
+  "author": {
+    "name": "uaisystems",
+    "url": "https://github.com/uaisystems"
+  },
+  "homepage": "https://github.com/uaisystems/LGPDBRASIL",
+  "repository": "https://github.com/uaisystems/LGPDBRASIL",
+  "license": "MIT",
+  "keywords": ["lgpd", "privacidade", "protecao-de-dados", "anpd", "compliance", "auditoria", "ia", "brasil"]
+}
